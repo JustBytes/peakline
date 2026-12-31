@@ -8,7 +8,7 @@ Play it at https://justbytes.github.io/peakline/
 
 ## Requirements
 
-A computer with a keyboard and a current version of Chrome, Edge, Firefox or Safari with WebGL 2. Progress is stored in the browser, there are no accounts.
+A computer with a keyboard and a current version of Chrome, Edge, Firefox or Safari with WebGL 2. Progress is stored in the browser, no registration is needed. Players who agree can share their best results in a world list, which uses Google Firebase.
 
 ## Controls
 
