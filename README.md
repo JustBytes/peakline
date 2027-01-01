@@ -1,6 +1,6 @@
 # PEAKLINE
 
-PEAKLINE is a skiing game for the browser with 31 runs in six resorts. You ski glaciers, forests, couloirs and pistes, collect points for clean turns and tricks, and find side routes. Steep powder slopes can release avalanches. A glider, a map, medals, quests and a shop for clothes and skis are part of the game.
+PEAKLINE is a skiing game for the browser with 32 runs in six resorts. You ski glaciers, forests, couloirs and pistes, collect points for clean turns and tricks, and find side routes. Steep powder slopes can release avalanches. A glider, a map, medals, quests and a shop for clothes and skis are part of the game.
 
 Play it at https://justbytes.github.io/peakline/
 
