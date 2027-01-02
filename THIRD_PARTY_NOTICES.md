@@ -42,6 +42,16 @@ Copernicus GLO-30. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 a
 - Licence: Copernicus DEM licence, https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf
 - Modified: cropped, smoothed and converted.
 
+## Surfaces
+
+Rock, bark and snow use photographs by Poly Haven, licence CC0, https://polyhaven.com/license. They were converted to normals and brightness.
+
+- Marble Cliff 01 by Amal Kumar, https://polyhaven.com/a/marble_cliff_01
+- Rock Face 03 by Dario Barresi and Rico Cilliers, https://polyhaven.com/a/rock_face_03
+- Pine Bark by Dimitrios Savva, https://polyhaven.com/a/pine_bark
+- Snow 01 by Rob Tuytel, https://polyhaven.com/a/snow_01
+- Snow 02 by Rob Tuytel, https://polyhaven.com/a/snow_02
+
 ## three.js 0.187.0
 
 https://threejs.org
